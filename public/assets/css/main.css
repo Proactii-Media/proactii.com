@@ -26361,10 +26361,42 @@ only screen and (min-width: 576px) and (max-width: 767px),
   z-index: 5;
 }
 
+.neo-section .neo-card:nth-child(1) .neo-icon svg {
+    stroke: #00AEEF;
+}
+
+.neo-section .neo-card:nth-child(2) .neo-icon svg {
+    stroke: #E3222E;
+}
+
+.neo-section .neo-card:nth-child(3) .neo-icon svg {
+    stroke:#8C3084;
+}
+
+.neo-section .neo-card:nth-child(4) .neo-icon svg {
+    stroke: #31B529;
+}
+
+.neo-section .neo-card:nth-child(1):hover {
+    background-color: #00AEEF; /* Cyan */
+}
+
+.neo-section .neo-card:nth-child(2):hover {
+    background-color: #E3222E; /* Magenta */
+}
+
+.neo-section .neo-card:nth-child(3):hover {
+    background-color: #8C3084; /* Yellow */
+}
+
+.neo-section .neo-card:nth-child(4):hover {
+    background-color: #31B529; /* Green */
+}
+
 .neo-section .neo-icon svg {
   width: 46px;
   height: 46px;
-  stroke: #0098C6;
+
   stroke-width: 1.9;
   fill: none;
   stroke-linecap: round;
@@ -26411,7 +26443,7 @@ only screen and (min-width: 576px) and (max-width: 767px),
 
 
 .neo-section .neo-card:hover {
-  background-color: #0098C6;
+ 
   transform: translateY(-12px) scale(1.01);
   box-shadow: 0 35px 55px -18px rgba(0, 70, 200, 0.45);
   border-color: rgba(255, 255, 255, 0.15);
@@ -27372,7 +27404,7 @@ p.text-margin {
     border-radius: 50%;
     background: #fff;
     color: #E80028;
-    font-size: 25px;
+    font-size: 25px;  
     font-weight: 500;
     cursor: pointer;
     z-index: 9999;
@@ -27429,4 +27461,43 @@ p.text-margin {
 .whatsapp-button:hover {
     background: #128C7E;
     color: #fff;
+}
+
+
+
+/* SERVICES HORIZONTAL SCROLL SLIDER */
+
+@media (min-width: 1200px) {
+
+    .dgs-service-slider {
+        width: 100%;
+        overflow: hidden;
+    }
+
+    .dgs-service-slider .dgs-service-bottom {
+        width: 100%;
+        overflow: hidden;
+    }
+
+    .dgs-service-slider .dgs-service-track {
+        display: flex !important;
+        flex-wrap: nowrap !important;
+        width: 200%;
+        max-width: none;
+        margin-left: 0;
+        margin-right: 0;
+        will-change: transform;
+    }
+
+    .dgs-service-slider .service-slide {
+        flex: 0 0 25% !important;
+        width: 25%;
+        max-width: 25%;
+        box-sizing: border-box;
+    }
+
+    .dgs-service-slider .service-box {
+        width: 100%;
+    }
+
 }
