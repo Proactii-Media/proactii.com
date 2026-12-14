@@ -10284,7 +10284,7 @@ only screen and (min-width: 992px) and (max-width: 1199px) {
   padding: 30px 15px;
   border-radius: 20px;
   transition: 0.9s;
-  border: 1px solid rgba(17, 16, 19, 0.08);
+  border: 1px solid rgba(0, 0, 0, 0.08);
 }
 
 .tp-blog-masonry-item:hover .tp-blog-masonry-thumb img {
@@ -26581,6 +26581,7 @@ only screen and (min-width: 576px) and (max-width: 767px),
 }
 
 .tp-blog-gird-sidebar-ptb .tp-blog-masonry-item {
+background-color: #FFFFFF;
   display: flex;
   flex-direction: column;
   width: 100%;

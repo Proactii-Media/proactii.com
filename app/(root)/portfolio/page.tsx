@@ -78,7 +78,8 @@ export default function Portfolio() {
             </section>
 
 
-<div className="tp-portfolio-area tp-portfolio-space-2 pb-90">
+<div className="tp-portfolio-area tp-portfolio-space-2 pb-90"  data-bg-color="#fff"
+                style={{ backgroundColor: "#fff", borderBottom: "1px solid #e5e7eb" }}>
     <div className="container container-1424">
         <div className="row protfoliomargin gx-50 grid">
             {portfolioData.map((item) => (

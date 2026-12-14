@@ -45,8 +45,8 @@ export default function Blogs() {
 
             <section
                 className="tp-experience-area pt-80 pb-80  "
-                data-bg-color="#fff"
-                style={{ backgroundColor: "#fff" }}
+                data-bg-color="#f7f7f7"
+                style={{ backgroundColor: "#f7f7f7" }}
             >
 
                 <div className="container container-1424">
@@ -78,7 +78,8 @@ export default function Blogs() {
                 </div>
             </section>
 
-            <section className="tp-blog-gird-sidebar-ptb pb-80">
+            <section className="tp-blog-gird-sidebar-ptb pb-80" data-bg-color="#f7f7f7"
+                style={{ backgroundColor: "#f7f7f7" }}>
                 <div className="container container-1424">
                     <div className="row gx-30">
                         {blogPosts.map((post) => (
