@@ -27503,11 +27503,3 @@ p.text-margin {
 
 }
 
-#header-sticky {
-    position: fixed !important;
-    top: 0 !important;
-    left: 0;
-    width: 100%;
-    z-index: 9999 !important;
-
-}
