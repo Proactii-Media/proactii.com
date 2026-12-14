@@ -26348,8 +26348,8 @@ only screen and (min-width: 576px) and (max-width: 767px),
   top: -48px;
   left: 50%;
   transform: translateX(-50%);
-  width: 80px;
-  height: 80px;
+  width: 72px;
+  height: 70px;
   background: #fff;
   border-radius: 34px;
   display: flex;
@@ -26394,8 +26394,8 @@ only screen and (min-width: 576px) and (max-width: 767px),
 }
 
 .neo-section .neo-icon svg {
-  width: 46px;
-  height: 46px;
+  width: 43px;
+  height: 43px;
 
   stroke-width: 1.9;
   fill: none;
