@@ -1070,7 +1070,7 @@ export const services: Service[] = [
         number: "02",
         title: "Website Development",
         slug: "web-development",
-        banner_image: "/assets/images/banner/web.png",
+        banner_image: "/assets/images/banner/web1.png",
         description:
             "Appealing and effective websites are one of the most potent marketing tools to reach wide audiences and satisfy their requirements.",
         details: [
