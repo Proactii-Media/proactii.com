@@ -1420,7 +1420,7 @@ export const services: Service[] = [
         number: "03",
         title: "Mobile App Development",
         slug: "mobile-app-development",
-        banner_image: "/assets/images/banner/app.png",
+        banner_image: "/assets/images/banner/app1.png",
         description:
             "With us, convert your ideas into user-friendly and easy-to-use applications, which increase your chances of success in the global market.",
 
