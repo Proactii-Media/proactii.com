@@ -15,7 +15,7 @@ export default function Footer() {
                 <div className="tp-footer-logo mb-25">
                   <Link href="/">
                     <img
-                      data-width="150"
+                      data-width="180"
                       src="/assets/images/logo.png"
                       alt="Proactii Media"
                     />
