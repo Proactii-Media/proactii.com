@@ -1889,7 +1889,7 @@ export const services: Service[] = [
                 website_image: "/assets/images/services_details/pay.png",
                 cat_banner_image: "/assets/images/banner/pay_banner.png",
 
-                leverage_title: "Leverage your <span class='text-red'>Business</span> with us",
+                leverage_title: "Leverage your <span class='text-red'>Business</span> with us iii",
                 leverage:
                     [
 
