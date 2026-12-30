@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import ReCAPTCHA from "react-google-recaptcha"; // V2 import
+import ReCAPTCHA from "react-google-recaptcha"; 
 import "swiper/css";
 import "swiper/css/pagination";
 import "swiper/css/navigation";
