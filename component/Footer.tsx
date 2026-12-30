@@ -11,7 +11,7 @@ export default function Footer() {
           <div className="row">
             {/* LOGO + ABOUT */}
             <div className="col-xl-4 col-lg-4 col-md-6">
-              <div className="tp-footer-widget mb-40 tp_fade_anim">
+              <div className="tp-footer-widget mb-40 ">
                 <div className="tp-footer-logo mb-25">
                   <Link href="/">
                     <img
@@ -32,7 +32,7 @@ export default function Footer() {
                 <div className="tp-footer-widget-social">
                   {/* LinkedIn */}
                   <a
-                    href="https://www.linkedin.com/"
+                    href="https://www.linkedin.com/company/proactii/"
                     aria-label="LinkedIn"
                     className="social-link linkedin"
                     target="_blank"
@@ -43,7 +43,7 @@ export default function Footer() {
 
                   {/* Instagram */}
                   <a
-                    href="https://www.instagram.com/"
+                    href="https://www.instagram.com/proactii/"
                     aria-label="Instagram"
                     className="social-link instagram"
                     target="_blank"
@@ -54,13 +54,22 @@ export default function Footer() {
 
                   {/* Facebook */}
                   <a
-                    href="https://www.facebook.com/"
+                    href="https://www.facebook.com/proactii"
                     aria-label="Facebook"
                     className="social-link facebook"
                     target="_blank"
                     rel="noopener noreferrer"
                   >
                     <i className="fa-brands fa-facebook-f"></i>
+                  </a>
+                  <a
+                    href="https://x.com/Proactii"
+                    aria-label="X (Twitter)"
+                    className="social-link twitter"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <i className="fa-brands fa-x-twitter"></i>
                   </a>
                 </div>
               </div>
@@ -69,7 +78,7 @@ export default function Footer() {
             {/* SERVICES */}
             <div className="col-xl-2 col-lg-4 col-md-6">
               <div
-                className="tp-footer-widget cr-footer-col-2 mb-40 tp_fade_anim"
+                className="tp-footer-widget cr-footer-col-2 mb-40 "
                 data-deley="0.1"
               >
                 <h3 className="tp-footer-widget-title mb-25">Services</h3>
@@ -77,30 +86,26 @@ export default function Footer() {
                 <div className="tp-footer-widget-menu">
                   <ul>
                     <li>
-                      <Link href="#">
+                      <Link href="/services-details/online-branding">
+                        Online Branding
+                      </Link>
+                    </li>
+                    <li>
+                      <Link href="/services-details/web-development">
                         Web Development
                       </Link>
                     </li>
                     <li>
-                      <Link href="#">
+                      <Link href="/services-details/mobile-app-development">
                         Mobile App Development
                       </Link>
                     </li>
                     <li>
-                      <Link href="#">
+                      <Link href="/services-details/digital-marketing">
                         Digital Marketing
                       </Link>
                     </li>
-                    <li>
-                      <Link href="#">
-                        UI/UX Design
-                      </Link>
-                    </li>
-                    <li>
-                      <Link href="#">
-                        Software Development
-                      </Link>
-                    </li>
+                 
                   </ul>
                 </div>
               </div>
@@ -109,7 +114,7 @@ export default function Footer() {
             {/* COMPANY */}
             <div className="col-xl-2 col-lg-4 col-md-6">
               <div
-                className="tp-footer-widget cr-footer-col-3 mb-40 tp_fade_anim"
+                className="tp-footer-widget cr-footer-col-3 mb-40 "
                 data-deley="0.2"
               >
                 <h3 className="tp-footer-widget-title mb-25">Company</h3>
@@ -123,13 +128,16 @@ export default function Footer() {
                       <Link href="/about">About Us</Link>
                     </li>
                     <li>
-                      <Link href="#">Portfolio</Link>
+                      <Link href="/portfolio">Portfolio</Link>
                     </li>
                     <li>
-                      <Link href="#">Blog</Link>
+                      <Link href="/blogs">Blog</Link>
                     </li>
                     <li>
-                      <Link href="#">Contact Us</Link>
+                      <Link href="/contact">Contact Us</Link>
+                    </li>
+                      <li>
+                      <Link href="/career">Careers</Link>
                     </li>
                   </ul>
                 </div>
@@ -139,7 +147,7 @@ export default function Footer() {
             {/* NEWSLETTER */}
             <div className="col-xl-4 col-lg-4 col-md-6">
               <div
-                className="tp-footer-widget cr-footer-col-4 mb-40 tp_fade_anim"
+                className="tp-footer-widget cr-footer-col-4 mb-40 "
                 data-deley="0.3"
               >
                 <h3 className="tp-footer-widget-title mb-25">
@@ -202,7 +210,7 @@ export default function Footer() {
               <div className="tp-copyright-content text-center text-lg-start">
                 <p>
                   All rights reserved — 2026 ©{" "}
-                  <Link href="/">Proactii Media</Link>
+                  <Link href="/">Proactii Media <span className="text-red-600 text-xl align-middle leading-none">♥</span> </Link>
                 </p>
               </div>
             </div>

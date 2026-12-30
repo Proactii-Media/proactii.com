@@ -5,6 +5,7 @@ import HomeWeAre from "@/component/HomeWeare";
 import Testimonial from "@/component/Testimonial"
 import AgentraServices from "@/component/AgentraServices";
 import ClientLogo from "@/component/Clientlogo"
+import HomeChatbot from "@/component/HomeChatbot";
 
 export default function Home() {
   return (
@@ -17,6 +18,8 @@ export default function Home() {
       <Testimonial />
       <AgentraServices />
       <ClientLogo />
+      <HomeChatbot />
+
 
       
     </>

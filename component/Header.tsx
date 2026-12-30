@@ -182,7 +182,7 @@ export default function Header() {
                                         <ul className="tp-submenu submenu">
                                             <li>
                                                 <Link
-                                                    href="career"
+                                                    href="careers"
                                                     onClick={() => setMobileMenuOpen(false)}
                                                 >
                                                     Careers
@@ -437,20 +437,12 @@ export default function Header() {
                                                  
 
                                                         <li>
-                                                            <Link href="/career">
-                                                                Career
+                                                            <Link href="/careers">
+                                                                Careers
                                                             </Link>
                                                         </li>
-
                                                     </ul>
-
-
                                                 </li>
-
-
-
-                                             
-
 
                                             </ul>
                                         </nav>
@@ -524,8 +516,6 @@ export default function Header() {
                     </div>
                 </div>
             </header>
-
-           
         </>
     );
 }
